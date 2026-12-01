@@ -7,7 +7,7 @@ tuned to.
 ## Quick start
 
 ```bash
-git clone <THIS_REPO_URL> nizar-skills && cd nizar-skills
+git clone https://github.com/Viscerall/nizar-hermes-skill-pack.git nizar-skills && cd nizar-skills
 
 # Option A — global for Claude Code (every project)
 mkdir -p ~/.claude/skills && cp -r skills/* ~/.claude/skills/
